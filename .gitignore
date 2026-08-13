@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv/
+
+# 数据与输出（体积大）
+datasets/
+runs/
+logs/
+data/
+
+# 本地安装包（torch wheels 等，约 2.4GB）
+wheels/
+
+# 模型权重（可训练生成，不入库）
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/

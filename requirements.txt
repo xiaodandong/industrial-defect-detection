@@ -1,0 +1,26 @@
+# ---- 核心深度学习（已通过 pip 单独安装 CUDA 版） ----
+# torch==2.6.0+cu124
+# torchvision==0.21.0+cu124
+# torchaudio==2.6.0+cu124
+
+# ---- 目标检测 / 分割 ----
+ultralytics>=8.3          # YOLOv8 / YOLO11
+opencv-python>=4.9
+
+# ---- 可视化与数据处理 ----
+matplotlib>=3.8
+pandas>=2.2
+numpy>=1.26
+tqdm>=4.66
+pillow>=10.0
+
+# ---- 异常检测（第二阶段安装） ----
+scikit-learn>=1.4
+scipy>=1.12
+timm>=1.0
+einops>=0.7
+anomalib>=1.1             # PatchCore / PaDiM / STPM 等
+
+# ---- 学习工具 ----
+jupyter
+ipykernel
