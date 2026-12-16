@@ -5,7 +5,7 @@
 
 # ---- 目标检测 / 分割 ----
 ultralytics>=8.3          # YOLOv8 / YOLO11
-opencv-python>=4.9
+opencv-python>=4.9,<6
 
 # ---- 可视化与数据处理 ----
 matplotlib>=3.8

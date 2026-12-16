@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "calibration_type": "planar_homography",
+  "camera_id": "camera01",
+  "source_image": "cases/CameraCalibration/image/11111.bmp",
+  "resolution": [
+    9344,
+    7000
+  ],
+  "pattern": {
+    "kind": "charuco",
+    "dictionary": "DICT_7X7_1000",
+    "squares": [
+      49,
+      40
+    ],
+    "square_length_mm": 7.0,
+    "marker_length_mm": 4.2,
+    "legacy_pattern": true
+  },
+  "board_bounds_mm": [
+    0.0,
+    0.0,
+    343.0,
+    280.0
+  ],
+  "board_to_image_matrix": [
+    [
+      -21.826417950254193,
+      0.0033688039349850023,
+      8516.995430667908
+    ],
+    [
+      0.1233477199105153,
+      -21.96155104662873,
+      6607.636880637865
+    ],
+    [
+      3.0320262745095525e-05,
+      3.6705122467421444e-06,
+      1.0
+    ]
+  ],
+  "image_to_board_matrix": [
+    [
+      -0.04586667532944768,
+      5.8190095475502284e-05,
+      390.2617651798825
+    ],
+    [
+      0.00016063193809644113,
+      -0.04607289785561108,
+      303.06487758581017
+    ],
+    [
+      1.3901000457368436e-06,
+      1.6734679683794087e-07,
+      1.0
+    ]
+  ],
+  "px_per_mm_center": 21.847240248745372,
+  "mm_per_px_center": 0.04577237164119286,
+  "px_per_mm_x": 21.84487807760796,
+  "px_per_mm_y": 21.849602675313484,
+  "corner_count": 1732,
+  "marker_count": 940,
+  "quality": {
+    "ransac_threshold_px": 3.0,
+    "inlier_count": 1695,
+    "inlier_ratio": 0.9786374133949192,
+    "inlier_rms_error_px": 0.7399320252721635,
+    "inlier_max_error_px": 3.0771424432746413,
+    "rms_error_px": 0.9137399867100349,
+    "mean_error_px": 0.6517651624950547,
+    "p99_error_px": 3.4509299878635615,
+    "max_error_px": 6.300408820522444,
+    "rms_error_mm_at_center_scale": 0.04182404625511034,
+    "mean_error_mm_at_center_scale": 0.0298328372405061,
+    "p99_error_mm_at_center_scale": 0.15795724991222812,
+    "max_error_mm_at_center_scale": 0.2883846540244029
+  },
+  "opencv_version": "5.0.0",
+  "created_at": "2026-12-15T08:46:42.142794+00:00",
+  "camera_intrinsics_calibrated": false,
+  "limitations": [
+    "Single-view planar calibration: valid only for points on the calibration board plane.",
+    "Camera intrinsics and lens distortion are not calibrated.",
+    "Camera pose, lens, focus, zoom and image resolution must remain unchanged.",
+    "Height differences between the product surface and the board plane cause scale/parallax errors."
+  ]
+}

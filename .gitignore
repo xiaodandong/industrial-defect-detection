@@ -27,3 +27,7 @@ wheels/
 # IDE
 .vscode/
 .idea/
+
+# checkpoint and generated case results
+*.ckpt
+cases/*/results/

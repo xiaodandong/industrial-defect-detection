@@ -1,0 +1,28 @@
+{
+  "case_id": "CameraCalibration",
+  "mode": "planar_homography",
+  "camera_id": "camera01",
+  "image_path": "cases/CameraCalibration/image/11111.bmp",
+  "resolution": [9344, 7000],
+  "pattern": {
+    "kind": "charuco",
+    "dictionary": "DICT_7X7_1000",
+    "squares": [49, 40],
+    "square_length_mm": 7.0,
+    "marker_length_mm": 4.2,
+    "legacy_pattern": true
+  },
+  "preprocess": {
+    "clahe": true,
+    "clip_limit": 3.0,
+    "tile_grid_size": [16, 16]
+  },
+  "homography": {
+    "ransac_reproj_threshold_px": 3.0
+  },
+  "rectification": {
+    "preserve_original_resolution": true,
+    "px_per_mm": null
+  },
+  "output_dir": "cases/CameraCalibration/outputs"
+}
